@@ -1224,7 +1224,7 @@ body::after {
   .what__box {
     display: flex;
     flex-direction: column;
-    gap: 1.875rem
+    gap: 1.5rem
   }
   .what__row:nth-of-type(1) .what__img {
     max-width: 100%;
@@ -1309,7 +1309,7 @@ body::after {
   .approach__box {
     display: flex;
     flex-direction: column;
-    gap: 1.875rem
+    gap: 1.5rem
   }
   .contact__box {
     padding: 6.25rem 1.25rem
@@ -1325,6 +1325,10 @@ body::after {
   }
   .footer__top p {
     font-size: 1.5rem
+  }
+  .footer__bottom {
+    flex-wrap: wrap;
+    justify-content: center
   }
   .hero__box {
     width: 100%;
@@ -1344,6 +1348,9 @@ body::after {
   }
   .what__container h2 {
     margin-left: 1.25rem
+  }
+  .what__text {
+    padding: 0 .9375rem
   }
   .what__img>img,
   .what__img>picture {
@@ -1391,6 +1398,9 @@ body::after {
   }
   .work__container h2 {
     padding-left: 1.25rem
+  }
+  .work__container {
+    gap: 1.5rem
   }
   .work__item p {
     font-size: 1rem
